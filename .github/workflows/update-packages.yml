@@ -197,7 +197,7 @@ jobs:
             url: '"https://github.com/GAM-team/GAM/releases/download/v{VERSION}/gam-{VERSION}-windows-x86_64.exe https://github.com/GAM-team/GAM/releases/download/v{VERSION}/gam-{VERSION}-windows-arm64.exe"'
           - id: "TobySuggate.GitFiend"
             repo: "GitFiend/Support"
-            url: "https://github.com/GitFiend/Support/releases/download/v{VERSION}/GitFiend.Setup.{VERSION}.exe"
+            url: "https://github.com/GitFiend/Support/releases/download/v{VERSION}/gitfiend_{VERSION}_x64-setup.exe"
           - id: "MrMarble.yoink"
             repo: "MrMarble/yoink"
             url: "https://github.com/MrMarble/yoink/releases/download/v{VERSION}/yoink_windows_amd64.zip"
