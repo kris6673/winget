@@ -143,7 +143,7 @@ jobs:
             url: "https://github.com/undergroundwires/privacy.sexy/releases/download/{VERSION}/privacy.sexy-Setup-{VERSION}.exe"
           - id: "pbek.QOwnNotes"
             repo: "pbek/QOwnNotes"
-            url: "https://github.com/pbek/QOwnNotes/releases/download/v{VERSION}/QOwnNotes.zip"
+            url: '"https://github.com/pbek/QOwnNotes/releases/download/v{VERSION}/QOwnNotes.msi https://github.com/pbek/QOwnNotes/releases/download/v{VERSION}/QOwnNotes.zip"'
           - id: "DavidRios.Remindr"
             repo: "MrDavidRios/remindr"
             url: "https://github.com/MrDavidRios/remindr/releases/download/v{VERSION}/Remindr-Setup-{VERSION}.exe"
