@@ -179,7 +179,7 @@ jobs:
             url: "https://github.com/UnderminersTeam/UndertaleModTool/releases/download/{VERSION}/UndertaleModTool_v{VERSION}-Windows.zip"
           - id: "UniversalMediaServer.UniversalMediaServer"
             repo: "UniversalMediaServer/UniversalMediaServer"
-            url: "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/{VERSION}/UMS-Windows-{VERSION}-x86_64.exe"
+            url: "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/{VERSION}/UMS-Windows-{VERSION}-1-x86_64.exe" # ponytail: upstream 15.11.0 asset has a "-1" rebuild suffix; drop the "-1" when the next UMS release lands
           - id: "GiantPinkRobots.Varia"
             repo: "giantpinkrobots/varia"
             url: "https://github.com/giantpinkrobots/varia/releases/download/v{VERSION}/varia-windows-setup-amd64.exe"
